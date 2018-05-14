@@ -1,1 +1,1 @@
-Welcome to the syriac-corpus wiki!
+Welcome to the srophe-app-data wiki!
