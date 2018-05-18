@@ -1,4 +1,4 @@
-# What are "Transliteration", "Romanization" and "Vocalization"?
+# Defining Terms
 
 Transliteration, in the sense used here, refers to the rendering of characters written in one script in another script. For example, the Syriac word ```ܟܬܒܐ``` can be transliterated into English as ```ktbʾ```. While transliteration can occur between any two scripts, transliteration into the Roman (or Latin) script can also be called "romanization". Finally it should be noted that romanization schemes themselves can vary based on the target language. For example a Anglicized transliteration of the Syriac letter ```ܫ``` might be ```sh``` while a Francophone romanization scheme might render the character as ```ch```.
 
