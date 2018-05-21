@@ -3,7 +3,7 @@
 We invite anyone with knowledge of Syriac to contribute to the Digital Syriac Corpus, and there are multiple ways to contribute:
 
 ### 1. Proofreading texts in the corpus
-Many of the texts in the Digital Syriac Corpus are unedited transcriptions (for more information on the “status” label for texts, click here [link]). This means that the transcriptions were made from manuscripts or print editions, but they have not been thoroughly checked for typing errors. If you see an error on any page, you can report it to the editors of the Digital Syriac Corpus using the “Corrections” button at the top right of every text page. Furthermore, if you would like to proofread an entire text and submit the edited text, you will be credited in the right-hand “About This Digital Text” box.
+Many of the texts in the Digital Syriac Corpus are unedited transcriptions (for more information on the “status” label for texts, click [https://github.com/srophe/syriac-corpus/wiki/Status-of-Texts-in-the-Digital-Syriac-Corpus](here)). This means that the transcriptions were made from manuscripts or print editions, but they have not been thoroughly checked for typing errors. If you see an error on any page, you can report it to the editors of the Digital Syriac Corpus using the “Corrections” button at the top right of every text page. Furthermore, if you would like to proofread an entire text and submit the edited text, you will be credited in the right-hand “About This Digital Text” box.
 
 _To submit an edited text_
 If you would like to edit an entire document in the corpus, there are multiple ways you can download the text directly from the Corpus in order to facilitate your editorial work. See the “How to View/Download Texts” page for more information.
