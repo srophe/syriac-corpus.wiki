@@ -1,10 +1,15 @@
 # Call for New Text Editions
+***
 Digital Syriac Corpus is pleased to invite proposals from scholars for new text editions to be published in digital format.
 
 Proposals for new text editions should follow the guidelines below and be submitted electronically to the general editor, James E. Walters at info@syriaccorpus.org. Scholars interested in preparing a proposal are encouraged to contact the editor in advance of submission.
 
+***
+
 ## Peer Review
 All submissions for new text editions will be submitted to blind peer-review.
+
+***
 
 ## Guidelines for New Submissions
 
@@ -25,6 +30,8 @@ You may also include a translation along with your text, but this is not require
 
 All publications must conform to the open access publication model of Digital Syriac Corpus, including use of the Creative Commons Attribution License.
 
+***
+## Proposals
 Proposals should include the following:
 
 1. Brief cover letter including:
