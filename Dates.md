@@ -4,7 +4,7 @@
     <div class="container">
     <div class="row">
         <div class="col-md-8">
-            <p>Sources cited in the Syriac Reference Portal frequently give approximate or estimated
+            <p>Sources cited in the Digital Syriac Corpus frequently give approximate or estimated
             dates in a variety of prose formats. In order to enable these approximate dates to be
             processed as machine-readable data, contributors should translate approximate prose dates into
             ranges with numeric values which reflect the level of precision in the source
