@@ -15,7 +15,6 @@ All submissions for new text editions will be submitted to blind peer-review.
 
 Proposal texts can be submitted in the following file formats:
 * Word processor documents (Microsoft Word, Mellel, LaTeX, Pages, rich text format, etc.)
-* PDF (please consult with the editors for compatibility issues)
 * XML (tagged according to the Digital Syriac Corpus Guidelines)
 
 **NOTE**: You do not have to encode your text edition in TEI/XML. If your submit your text as a document, and it is approved for publication, it will be converted to TEI/XML for you.
@@ -39,6 +38,6 @@ Proposals should include the following:
  - Indication of what kind of text edition is being proposed (diplomatic edition, critical edition, etc.).
  - Intellectual property statement indicating the sources of the content and any permissions that need to be obtained.
  - Description of current status of the project and timeline for completion.
-2. Title and brief abstract of the proposed volume (300 words max.)
+2. Title and brief abstract of the proposed edition (300 words max.).
  - Include description of the text and any relevant bibliography.
 3. C.V.(s) of the editor(s) and any other contributors, including any relevant digital skills.
