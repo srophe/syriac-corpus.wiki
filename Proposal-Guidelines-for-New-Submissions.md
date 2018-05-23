@@ -15,7 +15,7 @@ All submissions for new text editions will be submitted to blind peer-review.
 
 Proposal texts can be submitted in the following file formats:
 * Word processor documents (Microsoft Word, Mellel, LaTeX, Pages, rich text format, etc.)
-* PDF (preferred over word processor documents)
+* PDF (please consult with the editors for compatibility issues)
 * XML (tagged according to the Digital Syriac Corpus Guidelines)
 
 **NOTE**: You do not have to encode your text edition in TEI/XML. If your submit your text as a document, and it is approved for publication, it will be converted to TEI/XML for you.
